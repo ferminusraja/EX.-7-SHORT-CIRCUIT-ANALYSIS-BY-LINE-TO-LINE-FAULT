@@ -28,6 +28,8 @@ neglected.
 4. Find fault MVA for the specified bus and print the calculated value. 
 5. Stop the execution.
 # CIRCUIT DIAGRAM: 
+<img width="952" height="313" alt="image" src="https://github.com/user-attachments/assets/cf5e070a-5123-4a49-acf4-33ffb2620a2e" />
+
 # OUTPUT:
 # RESULT:
 Thus short circuit analysis by line to line fault is performed in etap software and the output is verified.
